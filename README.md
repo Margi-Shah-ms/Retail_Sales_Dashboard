@@ -85,5 +85,5 @@ Raw Data ➔ Data Cleaning ➔ Analysis Sheets ➔ Pivot Tables ➔ Interactive 
 
 ## 💻 Tech Stack & Tools Used
 
-- **Spreadsheet Tool:** Microsoft Excel 365
+- **Spreadsheet Tool:** Microsoft Excel 
 - **Analytics Techniques:** Data
